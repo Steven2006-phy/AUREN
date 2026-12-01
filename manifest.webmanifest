@@ -1,0 +1,17 @@
+{
+  "name": "AUREN Creative & Brand Studio",
+  "short_name": "AUREN",
+  "description": "Creative services, design education and inspiration.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07152f",
+  "theme_color": "#07152f",
+  "icons": [
+    {
+      "src": "/auren-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
